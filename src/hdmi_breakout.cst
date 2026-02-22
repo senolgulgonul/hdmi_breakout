@@ -1,0 +1,28 @@
+// Tang Nano 9K - Breakout Game
+// Clock
+IO_LOC "I_clk" 52;
+IO_PORT "I_clk" IO_TYPE=LVCMOS33;
+
+// S1 = pin 3 = paddle left (active low) - Bank 3 = 1.8V
+IO_LOC "I_btn_left" 3;
+IO_PORT "I_btn_left" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+// S2 = pin 4 = paddle right / reset (active low) - Bank 3 = 1.8V
+IO_LOC "I_btn_right" 4;
+IO_PORT "I_btn_right" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+// LEDs - Bank 3 = 1.8V (active low)
+IO_LOC "O_led[0]" 10;
+IO_LOC "O_led[1]" 11;
+IO_LOC "O_led[2]" 13;
+IO_LOC "O_led[3]" 14;
+IO_PORT "O_led[0]" IO_TYPE=LVCMOS18;
+IO_PORT "O_led[1]" IO_TYPE=LVCMOS18;
+IO_PORT "O_led[2]" IO_TYPE=LVCMOS18;
+IO_PORT "O_led[3]" IO_TYPE=LVCMOS18;
+
+// HDMI - ELVDS (no IO_PORT needed)
+IO_LOC "O_tmds_clk_p"     69,68;
+IO_LOC "O_tmds_data_p[0]" 71,70;
+IO_LOC "O_tmds_data_p[1]" 73,72;
+IO_LOC "O_tmds_data_p[2]" 75,74;

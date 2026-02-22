@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="video_top" Register="32" Alu="31" Lut="18" T_Register="300(32)" T_Alu="146(31)" T_Lut="823(18)">
+ <SubModule name="framebuffer_inst" Register="195" Alu="46" Lut="576" T_Register="195(195)" T_Alu="46(46)" T_Lut="576(576)"/>
+ <SubModule name="u_tmds_rpll"/>
+ <SubModule name="DVI_TX_Top_inst" Register="73" Alu="69" Lut="229" T_Register="73(73)" T_Alu="69(69)" T_Lut="229(229)"/>
+</Module>

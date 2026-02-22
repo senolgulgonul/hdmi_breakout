@@ -1,0 +1,18 @@
+-d D:\docs\ostim\digital\gowin\hdmi_breakout\impl\gwsynthesis\hdmi_breakout.vg
+-p GW1NR-9C-QFN88P-6
+-pn GW1NR-LV9QN88PC6/I5
+-cst D:\docs\ostim\digital\gowin\hdmi_breakout\src\hdmi_breakout.cst
+-cfg D:\docs\ostim\digital\gowin\hdmi_breakout\impl\pnr\device.cfg
+-sdc D:\docs\ostim\digital\gowin\hdmi_breakout\src\hdmi_breakout.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 50.000
